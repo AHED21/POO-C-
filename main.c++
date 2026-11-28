@@ -5,5 +5,5 @@ int main () {
         std::string ficher =nom+".txt";
         std::cout<<ficher.size()<<std::endl;
         ficher[0]='R';
-        std::cout<<ficher ;
+       
 } 
